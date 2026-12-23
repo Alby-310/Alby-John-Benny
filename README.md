@@ -5,8 +5,8 @@
 I turn raw data into clear insights and build reliable applications with Java. I'm looking for **[data analyst / Java developer]** opportunities.
 
 - 🎓 Btech in cse with health Informatics, VIT Bhopal
-- 🔭 Currently working on: [project]
-- 🌱 Currently learning: [e.g.Excel,advanced SQL,power BI]
+- 🔭 Currently working on: sales analysis and churn rate analysis
+- 🌱 Currently learning: [Excel,advanced SQL,power BI]
 
 <!-- Delete any badge for a tool you can't yet discuss in an interview -->
 
